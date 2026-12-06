@@ -8,7 +8,6 @@
 
 ![Skills](https://skillicons.dev/icons?i=react,nextjs,tailwind,js,ts,nodejs,express,git,github)
 
-![Profile views](https://komarev.com/ghpvc/?username=alenayksl&color=ff69b4)
 
 </div>
 
