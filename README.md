@@ -31,6 +31,4 @@ Tech-driven Management Information Systems student. I build responsive web appli
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Alenayksl&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=d63384&text_color=5c2a48&icon_color=e83e8c&ring_color=ff69b4)
-
 </div>
